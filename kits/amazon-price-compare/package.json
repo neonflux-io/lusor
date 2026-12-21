@@ -4,7 +4,7 @@
   "license": "MIT",
   "type": "module",
   "scripts": {
-    "start": "tsx run.ts",
+    "start": "node init && tsx run.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

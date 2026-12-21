@@ -11,6 +11,8 @@ if str(HERE) not in sys.path:
 
 from harness import SimulatedDevice, load_fixture  # noqa: E402
 
+import utils.transport
+import utils.session
 DEFAULT_SOLUTION = HERE / "starter-py" / "solution.py"
 
 
